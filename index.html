@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxoSecure</title>
+   <link rel="icon" href="4.png" type="image/x-icon">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: url('1.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .maintenance-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 40px 60px;
+      text-align: center;
+      max-width: 600px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    }
+
+    .maintenance-box img {
+      width: 110px;
+      height: auto;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 0 5px rgba(255,255,255,0.3));
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin: 10px 0;
+    }
+
+    .contact {
+      margin-top: 25px;
+      font-size: 1.1em;
+      line-height: 1.6em;
+    }
+
+    a {
+      color: #00c3ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      text-align: center;
+      color: #ffffff;
+      font-size: 0.85em;
+      padding: 12px 20px;
+      background: rgba(0, 0, 0, 0.6);
+      line-height: 1.4em;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.5);
+    }
+
+    @media (max-width: 600px) {
+      .maintenance-box {
+        padding: 25px 30px;
+      }
+      h1 {
+        font-size: 1.6em;
+      }
+      p {
+        font-size: 1em;
+      }
+      footer {
+        font-size: 0.75em;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div class="maintenance-box">
+      <!-- Logo de maintenance -->
+      <img src="2.png" alt="Logo maintenance">
+      <h1>Site en maintenance</h1>
+      <p>Notre site est actuellement en cours de mise à jour.</p>
+      <p>Pour toute demande d’information ou de devis, contactez-nous :</p>
+
+      <div class="contact">
+        📧 <a href="mailto:contact@luxosecure.fr">contact@luxosecure.fr</a><br>
+        📞 <a href="tel:+33782011872">07 82 01 18 72</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Immatriculation au RCS numéro 848 139 713 R.C.S Aix-r-provence <br>
+    Autorisation CNAPS : AUT-013-2118-06-05-20190690254<br>
+    Art L612-14 : "L'autorisation d'exercice ne confère aucune prérogative de puissance publique à l'entreprise ou aux personnes qui en bénéficient".
+  </footer>
+</body>
+</html>
